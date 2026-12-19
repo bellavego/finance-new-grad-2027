@@ -42,7 +42,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | *Members only* | Research Analyst - Retails (Softlines) | New York New York United States | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | Real Estate Asset Management Analyst | Boston | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | Fixed Income Quantitative Analyst | Merrimack | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
-| *Members only* | CIBC US Capital Markets | New York | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
+| *Members only* | US Capital Markets | New York | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | Institutional Sales Executive - Small Market | Scottsdale | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | Analyst, Asset Management | Calabasas +more | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | Asset Management Analyst | Chicago | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
