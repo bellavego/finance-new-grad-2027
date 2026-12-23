@@ -1,6 +1,6 @@
 # 2027 Finance New Grad and Entry-Level Jobs
 
-**323 open roles at 138 employers** · updated December 22, 2026
+**323 open roles at 138 employers** · updated December 23, 2026
 
 Full-time finance roles for the class of 2027 and anyone with 0-2 years of experience: analyst programs, investment banking, sales and trading, asset management, private credit, equity research.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Goldman Sachs (13), Jane Street (11), Two Sigma (10), Susquehanna International Group (10), Morgan Stanley (7), Robin Judson Partners (7), JPMorgan Chase (7), Optiver (7)
 
-**45 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027).
+**41 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/entry-level?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027).
 
@@ -71,10 +71,10 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Equity Research Analyst, Food Products & Producers | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | Real Estate Portfolio Reporting Analyst | Chicago | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | *Members only* | US Capital Markets | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
-| *Members only* | Analyst, Investment Analyst - Venture Investing | Kansas City | 0-2 yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
-| *Members only* | Analyst, Alternatives Manager Research | New York | None required | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
-| *Members only* | Analyst, Growth Equity Strategy | Baltimore | None required | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
-| *Members only* | Associate, Next Gen Compute Investing | San Francisco | None required | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
+| Ewing Marion Kauffman Foundation (via Growth Equity Interview Guide) | Analyst, Investment Analyst - Venture Investing | Kansas City | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/ewing-marion-kauffman-foundation-via-gro-analyst-investment-analyst-venture-investing-66a6609?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
+| Wilshire (via Growth Equity Interview Guide) | Analyst, Alternatives Manager Research | New York | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/wilshire-via-growth-equity-interview-gui-analyst-alternatives-manager-research-7b952aa?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
+| T. Rowe Price (via Growth Equity Interview Guide) | Analyst, Growth Equity Strategy | Baltimore | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/t-rowe-price-via-growth-equity-interview-analyst-growth-equity-strategy-33084d6?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
+| South Park Commons (via Growth Equity Interview Guide) | Associate, Next Gen Compute Investing | San Francisco | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/south-park-commons-via-growth-equity-int-associate-next-gen-compute-investing-2ac6766?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) | Investment Manager, Private Equity & Alternatives, Family Office (Boston) | Boston | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-investment-manager-private-equity-alternatives-family-office-boston-b2e3982?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) | Investment Professional, Manager Selection, Family Office (NYC) | New York City | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-investment-professional-manager-selection-family-office-nyc-0a49b1c?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) | Analyst, Small Cap Equity Hedge Fund (NYC) | New York City | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-small-cap-equity-hedge-fund-nyc-f3fbacc?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027) |
