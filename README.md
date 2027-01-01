@@ -22,6 +22,8 @@ Full-time finance jobs in the US for 2027 graduates and anyone with 0-2 years of
 - **Jan 31** · [Analyst, Real Estate Private Equity](https://www.bellavego.com/jobs/ascentris-analyst-real-estate-private-equity-e17a72d?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-closing) · Ascentris · Denver, CO · $90K-$115K a year
 - **Jan 31** · [Corporate Banking Analyst - TMT](https://www.bellavego.com/jobs/fifth-third-corporate-banking-analyst-tmt-48756b7?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-closing) · Fifth Third · Atlanta, GA +1
 
+**Coming back to this list?** Bookmark it. [Put closing dates in your calendar](https://github.com/bellavego/finance-internship-deadlines-calendar). [Copy the spreadsheet tracker](https://github.com/bellavego/finance-internship-tracker).
+
 Jump to: [Class of 2027 programs (48)](#class-of-2027-programs-48) · [Open to 0-2 years of experience (204)](#open-to-0-2-years-of-experience-204) · [Private equity, credit and venture (27)](#private-equity-credit-and-venture-27) · [Asset management and equity research (28)](#asset-management-and-equity-research-28) · [Investment banking (21)](#investment-banking-21) · [Trading, hedge funds and quant (55)](#trading-hedge-funds-and-quant-55) · [Real estate (26)](#real-estate-26) · [Wealth management (47)](#wealth-management-47) · [PhD roles (9)](#phd-roles-9) · [New in the last 3 days (14)](#new-in-the-last-3-days-14) · [Employers on this list (142)](#employers-on-this-list-142)
 
 **Closest lists**
@@ -366,7 +368,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 
 **Employers with the most open roles:** Morgan Stanley (11), Goldman Sachs (8), JPMorgan Chase (8), Bank of America (6), Edward Jones (6), Voya Financial (6). 149 postings state pay and 3 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/finance-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/finance-new-grad-2027/issues/new?template=role.yml).
 
 ## Employers on this list (142)
 
@@ -409,7 +411,9 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/finance/entry-level?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.trial). Free with a Google account, no card.
