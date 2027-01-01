@@ -12,7 +12,7 @@ Full-time finance jobs in the US for 2027 graduates and anyone with 0-2 years of
 - **Jan 31** · [Analyst, Real Estate Private Equity](https://www.bellavego.com/jobs/ascentris-analyst-real-estate-private-equity-e17a72d?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-closing) · Ascentris · Denver, CO · $90K-$115K a year
 - **Jan 31** · [Corporate Banking Analyst - TMT](https://www.bellavego.com/jobs/fifth-third-corporate-banking-analyst-tmt-48756b7?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-closing) · Fifth Third · Atlanta, GA +1
 
-Jump to: [Employers on this list (148)](#employers-on-this-list-148) · [Class of 2027 programs (48)](#class-of-2027-programs-48) · [Open to 0-2 years of experience (217)](#open-to-0-2-years-of-experience-217) · [Private equity, credit and venture (26)](#private-equity-credit-and-venture-26) · [Asset management and equity research (29)](#asset-management-and-equity-research-29) · [Investment banking (21)](#investment-banking-21) · [Trading, hedge funds and quant (57)](#trading-hedge-funds-and-quant-57) · [Real estate (26)](#real-estate-26) · [Wealth management (58)](#wealth-management-58) · [PhD roles (9)](#phd-roles-9) · [New in the last 3 days (14)](#new-in-the-last-3-days-14)
+Jump to: [Class of 2027 programs (48)](#class-of-2027-programs-48) · [Open to 0-2 years of experience (217)](#open-to-0-2-years-of-experience-217) · [Private equity, credit and venture (26)](#private-equity-credit-and-venture-26) · [Asset management and equity research (29)](#asset-management-and-equity-research-29) · [Investment banking (21)](#investment-banking-21) · [Trading, hedge funds and quant (57)](#trading-hedge-funds-and-quant-57) · [Real estate (26)](#real-estate-26) · [Wealth management (58)](#wealth-management-58) · [PhD roles (9)](#phd-roles-9) · [New in the last 3 days (14)](#new-in-the-last-3-days-14) · [Employers on this list (148)](#employers-on-this-list-148)
 
 **Recent free jobs, one from each area**
 
@@ -22,49 +22,14 @@ Jump to: [Employers on this list (148)](#employers-on-this-list-148) · [Class o
 - [Junior Quantitative Researcher](https://www.bellavego.com/jobs/akuna-capital-junior-quantitative-researcher-f1e0435?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-free) · Akuna Capital · Chicago, IL · $150K a year · posted Dec 28
 - [Rotational Analyst 2027](https://www.bellavego.com/jobs/rialto-capital-rotational-analyst-2027-9867e92?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-free) · Rialto Capital · Miami, FL · posted Nov 27
 
-**Closest lists:** [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Real Estate Internships and Entry-Level Jobs](https://github.com/bellavego/real-estate-internships-entry-level) · [Wealth Management Internships, Summer 2027, and Class of 2027 Programs](https://github.com/bellavego/wealth-management-internships-2027) · [Private Credit and Direct Lending Jobs](https://github.com/bellavego/private-credit-jobs) · [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs) · [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs) · [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) · [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs)
+**Closest lists**
 
-Programs for the class of 2027 come first.
-
-**324 open postings from 164 employers on our board** (288 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan Stanley (11), Goldman Sachs (8), JPMorgan Chase (8), Edward Jones (7), Voya Financial (6), Bank of America (5). 135 postings state pay and 3 state a closing date.
+- **By area:** [Investment banking](https://github.com/bellavego/entry-level-investment-banking-jobs) · [Quant](https://github.com/bellavego/quant-internships-new-grad-2027) · [Private credit](https://github.com/bellavego/private-credit-jobs) · [Credit analyst](https://github.com/bellavego/credit-analyst-jobs) · [Real estate](https://github.com/bellavego/real-estate-internships-entry-level) · [Wealth management](https://github.com/bellavego/wealth-management-internships-2027)
+- **By place:** [New York](https://github.com/bellavego/nyc-finance-jobs) · [Chicago](https://github.com/bellavego/chicago-finance-jobs) · [Boston](https://github.com/bellavego/boston-finance-jobs) · [Texas](https://github.com/bellavego/texas-finance-jobs) · [Charlotte](https://github.com/bellavego/charlotte-finance-jobs)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/finance-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
-## Employers on this list (148)
-
-| Employer | Jobs | Where |
-|---|---|---|
-| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 11 | Boston, New York, Cincinnati +6 |
-| [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 8 | Albany, Houston, New York |
-| [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 8 | Las Vegas, New York |
-| [Edward Jones](https://www.bellavego.com/firms/edward-jones?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 7 | Palm Coast, Xenia, Saint Louis +1 |
-| [Voya Financial](https://www.bellavego.com/firms/voya-financial?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 6 | Atlanta, San Diego, New York |
-| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 5 | Downey, Wilmington, Naples +2 |
-| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 5 | New York, Houston |
-| [Edgehog Trading](https://www.bellavego.com/firms/edgehog-trading?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 5 | Chicago |
-| [Cerity Partners](https://www.bellavego.com/firms/cerity-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | Norfolk, Nashville, Albany +4 |
-| [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | New York |
-| [Old Mission Capital](https://www.bellavego.com/firms/old-mission-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | New York, Chicago |
-| [PJT Partners](https://www.bellavego.com/firms/pjt-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | New York, San Francisco |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | Chicago, New York |
-| [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | Philadelphia, New York |
-| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Chicago |
-| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Redondo Beach, New York, Oakbrook Terrace |
-| [Citizens Financial Group](https://www.bellavego.com/firms/citizens-financial-group?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Charlotte |
-| [Cleveland Research](https://www.bellavego.com/firms/cleveland-research?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Cleveland |
-| [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | New York |
-| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Jacksonville, Columbus, Edina +2 |
-| [First Horizon](https://www.bellavego.com/firms/first-horizon?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Franklin, Mobile, Lake Charles |
-| [LPL Financial](https://www.bellavego.com/firms/lpl-financial?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Fort Mill, Tempe |
-| ArchBridge Family Office | 2 | St. Louis |
-| [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 2 | New York |
-| [Blue Trust](https://www.bellavego.com/firms/blue-trust?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 2 | Alpharetta, Bothell |
-
-123 more employers have up to 2 jobs each, in the tables below.
+Programs for the class of 2027 come first.
 
 ## Class of 2027 programs (48)
 
@@ -405,6 +370,46 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Wealth Management Services Specialist NL | Charlotte, NC | 0-2 yrs (est.) | [Opens Jan 2](https://www.bellavego.com/finance/entry-level/wealth-management?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=192a469&utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.locked-trial) |
 | Commodities Quant Analyst | Houston, TX | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/sales-trading?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=c518ef6&utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.locked-trial) |
 | Investment Strategist I | California +3 | 0-2 yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/wealth-management?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=37cf7f3&utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.locked-trial) |
+
+## This list in numbers
+
+**324 open postings from 164 employers on our board** (288 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan Stanley (11), Goldman Sachs (8), JPMorgan Chase (8), Edward Jones (7), Voya Financial (6), Bank of America (5). 135 postings state pay and 3 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/finance-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
+## Employers on this list (148)
+
+| Employer | Jobs | Where |
+|---|---|---|
+| [Morgan Stanley](https://www.bellavego.com/firms/morgan-stanley?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 11 | Boston, New York, Cincinnati +6 |
+| [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 8 | Albany, Houston, New York |
+| [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 8 | Las Vegas, New York |
+| [Edward Jones](https://www.bellavego.com/firms/edward-jones?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 7 | Palm Coast, Xenia, Saint Louis +1 |
+| [Voya Financial](https://www.bellavego.com/firms/voya-financial?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 6 | Atlanta, San Diego, New York |
+| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 5 | Downey, Wilmington, Naples +2 |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 5 | New York, Houston |
+| [Edgehog Trading](https://www.bellavego.com/firms/edgehog-trading?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 5 | Chicago |
+| [Cerity Partners](https://www.bellavego.com/firms/cerity-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | Norfolk, Nashville, Albany +4 |
+| [Jane Street](https://www.bellavego.com/firms/jane-street?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | New York |
+| [Old Mission Capital](https://www.bellavego.com/firms/old-mission-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | New York, Chicago |
+| [PJT Partners](https://www.bellavego.com/firms/pjt-partners?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | New York, San Francisco |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | Chicago, New York |
+| [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 4 | Philadelphia, New York |
+| [Akuna Capital](https://www.bellavego.com/firms/akuna-capital?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Chicago |
+| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Redondo Beach, New York, Oakbrook Terrace |
+| [Citizens Financial Group](https://www.bellavego.com/firms/citizens-financial-group?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Charlotte |
+| [Cleveland Research](https://www.bellavego.com/firms/cleveland-research?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Cleveland |
+| [D. E. Shaw](https://www.bellavego.com/firms/d-e-shaw?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | New York |
+| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Jacksonville, Columbus, Edina +2 |
+| [First Horizon](https://www.bellavego.com/firms/first-horizon?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Franklin, Mobile, Lake Charles |
+| [LPL Financial](https://www.bellavego.com/firms/lpl-financial?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 3 | Fort Mill, Tempe |
+| ArchBridge Family Office | 2 | St. Louis |
+| [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 2 | New York |
+| [Blue Trust](https://www.bellavego.com/firms/blue-trust?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.by-firm) | 2 | Alpharetta, Bothell |
+
+123 more employers have up to 2 jobs each, in the tables below.
 
 ## How to read this list
 
