@@ -1,8 +1,10 @@
 # New Grad Finance Jobs 2027 and Entry-Level Finance Jobs
 
+**As of January 2, 2027, 281 entry-level finance jobs and class of 2027 programs are open and free to read here, at 165 employers, including Morgan Stanley (11), JPMorgan Chase (9), Goldman Sachs (8), Bank of America (6) and Voya Financial (6).** The next closing date is January 3, 2027, at Prudential Financial.
+
 Full-time finance jobs in the US for 2027 graduates and anyone with 0-2 years of experience: analyst programs, investment banking, sales and trading, asset management, private credit, equity research and real estate.
 
-**281 jobs free to read.** Updated January 2, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/entry-level?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-search).
+Updated once a day. [Search and filter](https://www.bellavego.com/finance/entry-level?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the 8 newest roles here now ([titles](#new-in-the-last-3-days-8)).
 
@@ -431,7 +433,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/finance/entry-level?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/finance/entry-level?utm_source=github&utm_medium=list&utm_campaign=finance-new-grad-2027&utm_content=finance-new-grad-2027.trial). Free with a Google account, no card.
 
 ## Related lists
 
